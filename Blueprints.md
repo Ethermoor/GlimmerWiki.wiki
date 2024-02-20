@@ -1,0 +1,1 @@
+Blueprints are special JSON files used by Glimmer to define all the Glimmer entities such as particles and particle emitters. Below are the common attributes available to both particle and emitter blueprints.
