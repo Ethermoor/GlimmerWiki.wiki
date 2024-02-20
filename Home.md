@@ -1,4 +1,4 @@
-![alt text](/logo.png)
+<img src="https://github.com/Ethermoor/GlimmerWiki/blob/master/logo.png" height="300" />
 
 # Introduction
 Welcome to the official Glimmer plugin wiki! Here you can find detailed documentation on how to configure and use the Glimmer particle engine plugin. You can also navigate to the issues page to report any bugs you come across. 
