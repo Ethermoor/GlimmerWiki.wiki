@@ -1,0 +1,1 @@
+Outlined below are the various configuration options and files that come with Glimmer. These allow you to change the base functionality of different aspects of the plugin, such as resource pack generation. 
