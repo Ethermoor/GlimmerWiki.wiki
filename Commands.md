@@ -1,0 +1,1 @@
+Below are the commands available with the Glimmer plugin, most of these are only useful for testing purposes when you are creating new particle effects.
