@@ -7,6 +7,8 @@ Glimmer uses a static-analysis validation system that allows it to catch most us
 
 Every blueprint file must contain a field to specify what kind of blueprint it is: 
 
-`"blueprint": "PARTICLE"`
+```
+"blueprint": "PARTICLE"
+```
 
 The available blueprint types are: `PARTICLE` and `EMITTER`
