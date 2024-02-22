@@ -2,15 +2,27 @@ Below are the commands available with the Glimmer plugin, most of these are only
 
 # General
 
-`/glimmer reload` - Reloads all Glimmer blueprints from file
+```
+/glimmer reload
+``` 
+- Reloads all Glimmer blueprints from file
 
 # Particle
 
-`/glimmer particle list` - Lists all of the loaded Particle blueprints
+```
+/glimmer particle list
+``` 
+- Lists all of the loaded Particle blueprints
 
-`/glimmer particle reload` - Reloads all of the Particle blueprints from file
+```
+/glimmer particle reload
+```
+ - Reloads all of the Particle blueprints from file
 
-`/glimmer particle spawn <name> [count] [offsetX] [offsetY] [offsetZ]` - Useful testing command for spawning particles with an emitter
+```
+/glimmer particle spawn <name> [count] [offsetX] [offsetY] [offsetZ]
+``` 
+- Useful testing command for spawning particles with an emitter
 
 | Field | Type | Default | Description |
 | ----- | ---- | ------- | ----------- |
@@ -21,8 +33,17 @@ Below are the commands available with the Glimmer plugin, most of these are only
 
 # Emitter
 
-`/glimmer emitter list` - Lists all of the loaded Emitter blueprints
+```
+/glimmer emitter list
+``` 
+- Lists all of the loaded Emitter blueprints
 
-`/glimmer emitter reload` - Reloads all of the Emitter blueprints from file
+```
+/glimmer emitter reload
+``` 
+- Reloads all of the Emitter blueprints from file
 
-`/glimmer emitter spawn <name>` - Useful testing command for spawning an emitter manually (spawned a couple blocks in front of the player)
+```
+/glimmer emitter spawn <name>
+``` 
+- Useful testing command for spawning an emitter manually (spawned a couple blocks in front of the player)
