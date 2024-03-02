@@ -1,1 +1,1 @@
-Outlined below are the various configuration options and files that come with Glimmer. These allow you to change the base functionality of different aspects of the plugin, such as resource pack generation. 
+Glimmer currently does not provide any configuration (YML) files, this is because using blueprints you can customize the behavior of the plugin entirely. If you have a specific request for a configuration option you would like added, raise a ticket in Discord and I'll get back to you ASAP.
