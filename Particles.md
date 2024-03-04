@@ -15,6 +15,31 @@ These are the blueprint fields specific to `ITEM` type particles
 | appearance.material | String | ✔️ | N/A | A Spigot Material Enum value, full list [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
 | appearance.custom_model_data | Integer | ❌ | 0 | Custom model data to apply to the item |
 
+## Example
+```
+{
+	"blueprint": "PARTICLE",
+	"appearance": {	
+		"mode": "ITEM",
+		"material": "RED_CONCRETE",
+		"size": 0.10,
+		"billboard": "FIXED",
+		"emissive": true,
+		"view_range": 25.0
+	},
+	"motion": {
+		"mode": "OUTWARDS",
+		"speed": 7.0,
+		"acceleration": [0.0,0.05,0.0]
+	},
+	"scale": {
+		"size": 0.01,
+		"delay": 0.05,
+		"duration": 0.9
+	},
+	"lifetime": 0.85
+}
+```
 
 # Text Particles
 Text particles allow you to display text as a particle
