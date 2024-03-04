@@ -71,12 +71,12 @@ These are the blueprint fields common to all particle blueprints.
 | appearance.billboard | String | ❌ | `CENTER` | The billboarding type of the particle, this controls how the particle rotates relative to the camera. See: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Display.Billboard.html |
 | appearance.emissive | Boolean | ❌ | true | Whether or not the particle is emissive | 
 | appearance.view_range | Double | ❌ | 25.0 | The view range of the particle (how far away it is visible from) |
-| motion | JSON Object | ✔️ | N/A | JSON Object containing information about the particle's motion |
+| motion | JSON Object | ❌ | N/A | JSON Object containing information about the particle's motion |
 | motion.mode | String | ✔️ | N/A | The motion mode to use for the particle. Available modes: `INWARDS`, `OUTWARDS` and `DIRECTION` |
 | motion.direction | JSON Array | Required when motion mode is `DIRECTION` | N/A | JSON Array containing 3 doubles representing the direction vector. This vector is normalized when parsed. |
 | motion.speed | Double | ✔️ | N/A | The speed that the particle should move it, this is roughly in blocks per second |
 | motion.acceleration | JSON Array | ✔️ | N/A | JSON Array containing 3 doubles representing the acceleration vector. This vector's magnitude is used as the acceleration speed |
-| scale | JSON Object | ✔️ | N/A | JSON Object containing information about the particle's scaling animation |
+| scale | JSON Object | ❌ | N/A | JSON Object containing information about the particle's scaling animation |
 | scale.size | Double | ✔️ | N/A | The size that the particle should scale to during the animation |
 | scale.duration | Double | ✔️ | N/A | The duration the animation should take to reach the target size above |
 | scale.delay | Double | ✔️ | N/A | The delay before the scaling animation should start. |
