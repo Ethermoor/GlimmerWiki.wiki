@@ -20,16 +20,16 @@ Below are the commands available with the Glimmer plugin, most of these are only
  - Reloads all of the Particle blueprints from file
 
 ```
-/glimmer particle spawn <name> [count] [offsetX] [offsetY] [offsetZ]
+/glimmer particle spawn <name> [count] [sizeX] [sizeY] [sizeZ]
 ``` 
-- Useful testing command for spawning particles with an emitter
+- Useful testing command for spawning particles without an emitter, the shape used is `BOX`.
 
 | Field | Type | Default | Description |
 | ----- | ---- | ------- | ----------- |
 | count | integer | 1 | The number of particles to spawn | 
-| offsetX | double | 0.0 | The X offset to spawn the particles at | 
-| offsetY | double | 0.0 | The Y offset to spawn the particles at | 
-| offsetZ | double | 0.0 | The Z offset to spawn the particles at | 
+| sizeX | double | 0.0 | The X size of the shape to spawn the particles in | 
+| sizeY | double | 0.0 | The Y size of the shape to spawn the particles in | 
+| sizeZ | double | 0.0 | The Z size of the shape to spawn the particles in | 
 
 # Emitter
 
