@@ -1,4 +1,4 @@
-Particles are the basic building blocks in Glimmer. A particle by itself, only defines the appearance, movement, and scaling of one individual particle in an effect. There are three types of particles in Glimmer: IMAGE, ITEM and TEXT. Examples are provided below.
+Particles are the basic building blocks in Glimmer. A particle by itself, only defines the appearance, movement, and scaling of one individual particle in an effect. There are three types of particles in Glimmer: ITEM and TEXT. Examples are provided below.
 
 # Item Particles
 Item particles allow you to display any Minecraft item as a particle, you can specify the material, custom model data and other attributes. 
@@ -11,9 +11,9 @@ These are the blueprint fields specific to `ITEM` type particles
 | ----- | ---- | -------- | ------- | ----------- |
 | appearance | JSON Object | ✔️ | N/A | JSON Object containing information about the particle's appearance |
 | appearance.mode | String | ✔️ | N/A | The appearance mode for the particle (see above). One of: `ITEM`, `IMAGE`, or `TEXT` |
-| appearance.texture | String | Required with `IMAGE` mode | N/A | The path to the texture for this particle, path is relative to the "textures" folder within the plugin generated folder. i.e `plugins/Glimmer/textures` |
 | appearance.material | String | ✔️ | N/A | A Spigot Material Enum value, full list [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
 | appearance.custom_model_data | Integer | ❌ | 0 | Custom model data to apply to the item |
+| appearance.color | JSON Array | ❌ | NONE | The dye color applied to the item, this is an array containing 3 values representing red, blue, and green channels respectively, on a 0-255 scale. i.e `"color": [255,0,0]` is full red. Note: Color only applies to dyeable items like leather armor! |
 
 ## Example
 ```
