@@ -19,7 +19,7 @@ The shape of the emitter controls the area where the particles can spawn. Curren
 | mode.lifetime | Double | Required when mode is `LOOPING` | N/A | The lifetime of the emitter, i.e how long it lasts (in seconds) |
 | mode.delay | Double | Required when mode is `LOOPING` | N/A | The delay in between the emitter firing/emitting (in seconds) |
 | shape | JSON Object | ✔️ | N/A | JSON Object containing information about emitter shape | 
-| shape.type | String | ✔️ | N/A | The type of the shape, currently available: `BOX` and `SPHERE` |
+| shape.type | String | ✔️ | N/A | The type of the shape, currently available: `BOX`, `SPHERE` and `DISC` |
 | shape.sizeX | Double | ❌ | 1.0 | The X size of the shape |
 | shape.sizeY | Double | ❌ | 1.0 | The Y size of the shape |
 | shape.sizeZ | Double | ❌ | 1.0 | The Z size of the shape |
