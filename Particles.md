@@ -10,7 +10,7 @@ These are the blueprint fields specific to `ITEM` type particles
 | Field | Type | Required | Default | Description |
 | ----- | ---- | -------- | ------- | ----------- |
 | appearance | JSON Object | ✔️ | N/A | JSON Object containing information about the particle's appearance |
-| appearance.mode | String | ✔️ | N/A | The appearance mode for the particle (see above). One of: `ITEM`, `IMAGE`, or `TEXT` |
+| appearance.mode | String | ✔️ | N/A | The appearance mode for the particle (see above). One of: `ITEM` or `TEXT` |
 | appearance.material | String | ✔️ | N/A | A Spigot Material Enum value, full list [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
 | appearance.custom_model_data | Integer | ❌ | 0 | Custom model data to apply to the item |
 | appearance.color | JSON Array | ❌ | NONE | The dye color applied to the item, this is an array containing 3 values representing red, blue, and green channels respectively, on a 0-255 scale. i.e `"color": [255,0,0]` is full red. Note: Color only applies to dyeable items like leather armor! |
