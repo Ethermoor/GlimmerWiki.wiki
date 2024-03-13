@@ -4,7 +4,7 @@ Particle emitters are what you can use to actually define a specific effect. The
 There are two modes available for particle emitters: `ONCE` and `LOOPING`. Like their names suggest, the `ONCE` mode will simply fire the particle emitter once and then destroy it; whereas the `LOOPING` mode allows you to fire the emitter multiple times for a specified duration with a specified delay between fires. 
 
 ## Shape
-The shape of the emitter controls the area where the particles can spawn. Currently the following shapes are available: `BOX` and `SPHERE`. You can control the size and offsets of the shape, and also choose to spawn the particles only on the surface of the shape.
+The shape of the emitter controls the area where the particles can spawn. Currently the following shapes are available: `BOX`, `SPHERE` and `DISC`. You can control the size and offsets of the shape, and also choose to spawn the particles only on the surface of the shape.
 
 ## Blueprint
 
@@ -23,8 +23,8 @@ The shape of the emitter controls the area where the particles can spawn. Curren
 | shape.sizeX | Double | ❌ | 1.0 | The X size of the shape |
 | shape.sizeY | Double | ❌ | 1.0 | The Y size of the shape |
 | shape.sizeZ | Double | ❌ | 1.0 | The Z size of the shape |
-| shape.radius | Double | ❌ | 1.0 | The radius of the sphere when shape type is `SPHERE` |
-| shape.surface | Boolean (true/false) | ❌ | false | Whether or not to spawn the particles only on the surface of the shape. Currently only works for `SPHERE` type |
+| shape.radius | Double | ❌ | 1.0 | The radius of the shape when shape type is `SPHERE` or `DISC` |
+| shape.surface | Boolean (true/false) | ❌ | false | Whether or not to spawn the particles only on the surface of the shape. |
 | shape.offsetX | Double | ❌ | 0.0 | The X offset to display the particles at |
 | shape.offsetY | Double | ❌ | 0.0 | The Y offset to display the particles at |
 | shape.offsetZ | Double | ❌ | 0.0 | The Z offset to display the particles at |
