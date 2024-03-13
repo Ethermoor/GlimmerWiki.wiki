@@ -11,5 +11,7 @@ Glimmer currently only has support for MythicMobs, if you want to request suppor
 
 ### Example Usage
 `effect:glimmer:emit{bp=emitter; particle=particle; amount=1; audience=Nearby} @SelfLocation ~onTimer:2`
+
 `effect:glimmer:particle{bp=text_particle; amount=1; text=HELLO; sX=0.5; sY=0.5; sZ=0.5; audience=Nearby} @SelfLocation ~onTimer:2`
+
 `effect:glimmer:particle{bp=sparks_particle; shape=SPHERE; radius=1.0; surface=true; amount=20; audience=Nearby} @SelfLocation{y=2} ~onTimer:2`
