@@ -1,4 +1,4 @@
-Particles are the basic building blocks in Glimmer. A particle by itself, only defines the appearance, movement, and scaling of one individual particle in an effect. There are three types of particles in Glimmer: ITEM and TEXT. Examples are provided below.
+Particles are the basic building blocks in Glimmer. A particle by itself, only defines the appearance, movement, and scaling of one individual particle in an effect. There are two types of particles in Glimmer: ITEM and TEXT. Examples are provided below.
 
 # Item Particles
 Item particles allow you to display any Minecraft item as a particle, you can specify the material, custom model data and other attributes. 
