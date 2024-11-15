@@ -71,6 +71,12 @@ These are the blueprint fields common to all particle blueprints.
 | appearance.billboard | String | ❌ | `CENTER` | The billboarding type of the particle, this controls how the particle rotates relative to the camera. See: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Display.Billboard.html |
 | appearance.emissive | Boolean | ❌ | true | Whether or not the particle is emissive | 
 | appearance.view_range | Double | ❌ | 25.0 | The view range of the particle (how far away it is visible from) |
+| appearance.pitch | Double | ❌ | 0.0 | The pitch rotation of the particle |
+| appearance.yaw | Double | ❌ | 0.0 | The yaw rotation of the particle |
+| appearance.min_pitch | Double | ❌ | 0.0 | Specifies the minimum range for randomized pitch value. When both min and max are set, the rotation is randomized in the range for every particle spawn |
+| appearance.max_pitch | Double | ❌ | 0.0 | Specifies the maximum range for randomized pitch value. When both min and max are set, the rotation is randomized in the range for every particle spawn |
+| appearance.min_yaw | Double | ❌ | 0.0 | Specifies the minimum range for randomized yaw value. When both min and max are set, the rotation is randomized in the range for every particle spawn |
+| appearance.max_yaw | Double | ❌ | 0.0 | Specifies the maximum range for randomized yaw value. When both min and max are set, the rotation is randomized in the range for every particle spawn |
 | motion | JSON Object | ❌ | N/A | JSON Object containing information about the particle's motion |
 | motion.mode | String | ✔️ | N/A | The motion mode to use for the particle. Available modes: `INWARDS`, `OUTWARDS` and `DIRECTION` |
 | motion.direction | JSON Array | Required when motion mode is `DIRECTION` | N/A | JSON Array containing 3 doubles representing the direction vector. This vector is normalized when parsed. |
