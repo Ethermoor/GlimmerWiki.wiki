@@ -85,7 +85,7 @@ These are the blueprint fields common to all particle blueprints.
 | appearance.max_yaw | Double | ❌ | 0.0 | Specifies the maximum range for randomized yaw value. When both min and max are set, the rotation is randomized in the range for every particle spawn |
 | motion | JSON Object | ❌ | N/A | JSON Object containing information about the particle's motion |
 | motion.mode | String | ✔️ | N/A | The motion mode to use for the particle. Available modes: `INWARDS`, `OUTWARDS` and `DIRECTION` |
-| motion.direction | JSON Array | Required when motion mode is `DIRECTION` | N/A | JSON Array containing 3 doubles representing the direction vector. This vector is normalized when parsed. |
+| motion.direction | JSON Array | Required when motion mode is `DIRECTION` | N/A | JSON Array containing 3 doubles representing the direction vector. This vector is normalized when parsed. When used in combination with motion modes "INWARDS" or "OUTWARDS", it adds the vector as a scalar to the random direction generated |
 | motion.speed | Double | ✔️ | N/A | The speed that the particle should move it, this is roughly in blocks per second |
 | motion.acceleration | JSON Array | ✔️ | N/A | JSON Array containing 3 doubles representing the acceleration vector. This vector's magnitude is used as the acceleration speed |
 | scale | JSON Object | ❌ | N/A | JSON Object containing information about the particle's scaling animation |
