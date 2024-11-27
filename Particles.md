@@ -94,5 +94,5 @@ These are the blueprint fields common to all particle blueprints.
 | scale.delay | Double | ✔️ | N/A | The delay before the scaling animation should start. |
 | texture | JSON Object | ❌ | N/A | JSON Object containing information about the particle's texture animation |
 | texture.frames | JSON Array | ✔️ | N/A | An array of integer/long custom model data values representing frames in the animation |
-| texture.mode | String | ✔️ | N/A | The texture mode to use for the particle. Available modes: 'HOLD' and 'LOOP'. Hold will cause the animation to hold the last frame, while loop will continuously loop through the frames |
+| texture.mode | String | ✔️ | N/A | The texture mode to use for the particle. Available modes: 'HOLD','LOOP' and 'RANDOM'. Hold will cause the animation to hold the last frame, while loop will continuously loop through the frames. Random will select a random frame at spawn and hold it. |
 | texture.frame_rate | Double | ✔️ | 1.0 | The rate that the texture animation plays at, in game ticks. 1 Represents every tick, 2 is every other tick, etc. |
