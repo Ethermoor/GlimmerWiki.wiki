@@ -14,6 +14,10 @@ These are the blueprint fields specific to `ITEM` type particles
 | appearance.material | String | ✔️ | N/A | A Spigot Material Enum value, full list [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) |
 | appearance.custom_model_data | Integer | ❌ | 0 | Custom model data to apply to the item |
 | appearance.color | JSON Array | ❌ | NONE | The dye color applied to the item, this is an array containing 3 values representing red, blue, and green channels respectively, on a 0-255 scale. i.e `"color": [255,0,0]` is full red. Note: Color only applies to dyeable items like leather armor! |
+| gradient | JSON Object | ❌ | N/A | JSON Object containing information about a color/gradient animation |
+| gradient.color | JSON Array | ✔️ | N/A | The end color in the gradient animation. Same format as appearance.color |
+| gradient.duration | Double | ✔️ | N/A | The duration the animation should take to reach the target color above |
+| gradient.delay | Double | ✔️ | N/A | The delay before the gradient animation should start. |
 
 ## Example
 ```
