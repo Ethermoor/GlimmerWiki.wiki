@@ -73,7 +73,9 @@ These are the blueprint fields common to all particle blueprints.
 | appearance.mode | String | ✔️ | N/A | The appearance mode for the particle (see above). One of: `ITEM`, `IMAGE`, or `TEXT` |
 | appearance.size | Double | ✔️ | N/A | The size of the particle. Minimum 0.0, maximum 100.0 | 
 | appearance.billboard | String | ❌ | `CENTER` | The billboarding type of the particle, this controls how the particle rotates relative to the camera. See: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Display.Billboard.html |
-| appearance.emissive | Boolean | ❌ | true | Whether or not the particle is emissive | 
+| appearance.emissive | Boolean | ❌ | true | Whether or not the particle is emissive, true sets sky_light and block_light to maximum (15) | 
+| appearance.sky_light | Integer | ❌ | true | Between 0-15 https://minecraft.fandom.com/wiki/Light. If value is set, overrides "emissive" | 
+| appearance.block_light | Integer | ❌ | true | Between 0-15 https://minecraft.fandom.com/wiki/Light. If value is set, overrides "emissive" | 
 | appearance.view_range | Double | ❌ | 25.0 | The view range of the particle (how far away it is visible from) |
 | appearance.pitch | Double | ❌ | 0.0 | The pitch rotation of the particle |
 | appearance.yaw | Double | ❌ | 0.0 | The yaw rotation of the particle |
